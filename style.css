@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Istok+Web:ital,wght@0,400;0,700;1,400;1,700&family=Jaro:opsz@6..72&display=swap');
+
+html, body {
+    box-sizing: border-box;
+    height: 100vh;            /* force viewport full height */
+    overflow: hidden;  
+           /* empêche tout scroll */
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+:root {
+    --primary-color: 0, 0, 0;
+    --secondary-color: 255, 255, 255;
+    --blue-main: 36, 67, 141;
+    --blue-light: 73, 157, 214;
+    --blue-accent: 88, 101, 242;
+    --blue-dark: 16, 41, 81;
+}
+
+body {
+    max-width: 360px;
+    margin: 0 auto;
+    font-family: 'Inter', Arial, sans-serif; /* utiliser Inter importée */
+    height: 100vh;             /* remplacer min-height pour verrouiller la hauteur */
+    display: flex;
+    flex-direction: column;
+    background: rgb(var(--secondary-color));
+    color: rgb(var(--primary-color));
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    padding: 0.8rem 1rem; /* réduit padding pour tenir sans scroll */
+}
+
+logo-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;            /* espace entre l'éventuelle icône et le texte */
+    text-decoration: none;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;  /* aligne "Bank" sur la baseline de "Aegis" */
+    gap: 0.25rem;           /* petit espace entre h3 et h5 */
+}
+
+/* annuler marges par défaut des titres */
+.logo-text h3,
+.logo-text h5 {
+    margin: 0;
+    line-height: 1;
+}
+
+/* ajustements visuels */
+.logo-text h3 {
+    font-size: 1.7rem;     /* garder taille souhaitée */
+    font-weight: 900;
+    color :black; /* couleur noire pour "Aegis" */
+}
+
+.logo-text h5 {
+    font-size: 1.7rem;    /* plus petit et sur la même ligne */
+    font-weight: 500;
+    color: rgb(var(--blue-accent));
+}
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin: 0;                 /* unité et valeur corrigées */
+    font-size: 0.8rem;
+    color: rgb(var(--primary-color)); /* nom de variable corrigé */
+    letter-spacing: 0px;
+}
+.nav-actions .nav-link,
+.nav-actions .nav-link:link,
+.nav-actions .nav-link:visited {
+    color: rgb(var(--primary-color)); /* noir */
+    text-decoration: none;
+}
+main {
+    flex: 1 0 auto;            /* prendre l'espace restant */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between; /* distribue pour éviter débordement */
+    padding: 0.8rem 0.8rem;    /* réduit padding */
+    overflow: hidden;          /* sécurise pas de scroll interne */
+}
+
+main h1 {
+    font-size: 1.0rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    margin: 0.6rem 0 0.6rem 0;
+}
+main p {
+    font-size: 0.8rem;
+    margin-bottom: 1rem;      /* fortement réduit pour éviter scroll */
+    font-weight: bold;
+}
+
+.offre-card {
+    background: rgba(var(--blue-light), 0.3);
+    border-radius: 20px;
+    padding: 1.4rem 1.2rem;   /* réduit padding */
+    margin: 1rem 0;
+    box-shadow: 0 4px 12px rgba(var(--blue-main), 0.08);
+    display: inline-block;
+    min-width: 240px;
+    max-width: 100%;
+}
+
+.offre-card h2 {
+    font-size: 1.6rem;
+    margin: 0.1rem 0;
+    font-family: 'inter', sans-serif;
+    font-weight: var (--blue-light);
+}
+
+.offre-card p {
+    margin: 0;
+    color: rgb(var(--blue-dark));
+    font-weight: lvar(--blue-light);
+}
+
+.offre-card button {
+    background: rgb(var(--blue-light));
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 0.6rem 1.6rem;
+    font-size: 1rem;
+    margin-top: 0.8rem;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(var(--blue-dark), 0.08);
+    transition: background 0.2s;
+}
+
+.offre-card button:hover {
+    background: rgb(var(--blue-dark));
+}
+
+section h3 {
+    margin: 1.2rem 0 rem 0;
+    font-size: 1.4rem;
+    font-family: 'Jaro', sans-serif;
+    color: rgb(var(--blue-dark));
+}
+
+footer {
+    text-align: center;
+    padding: 0.8rem 0 0.5rem 0;
+    background: rgb(var(--secondary-color));
+}
+
+footer p {  /* footer p2 remplacé par footer p */
+    margin: 0.4rem 0;
+    font-size: 0.9rem;
+    font-family: 'inter', sans-serif;
+    font-weight: var(--blue-light);
+}
+
+footer h6, footer h7 {
+    display: inline-block;
+    margin: 0 0.4rem;
+    font-size: 0.9rem;
+     font-family: 'inter', sans-serif;
+    font-weight: var(--blue-light);
+}
+
+
+footer img {
+    height: 32px;
+    margin: 0 0.4rem;
+    vertical-align: middle;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer .reseaux {
+    margin: 0.6rem 0;
+}
+
+footer strong {
+    color: rgb(var(--blue-main));
+    font-size: 1.05rem;
+    letter-spacing: 1px;
+}
+footer {
+    margin-top: 0.8rem;
+}
+
+/* Media query ajustée */
+@media (max-width: 360px) {
+    main, header, footer {
+        padding-left: 0.4rem;
+        padding-right: 0.4rem;
+    }
+    .offre-card {
+        padding: 0.8rem 0.6rem;
+    }
+    header h3 {
+        font-size: 1.2rem;
+    }
+}
